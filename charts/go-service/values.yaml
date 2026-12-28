@@ -2,7 +2,7 @@ replicaCount: 1
 
 image:
   repository: ghcr.io/helenzalizniuk/go-service-template
-  tag: "init"
+  tag: "sha-dd17492"
   pullPolicy: IfNotPresent
 
 service:
